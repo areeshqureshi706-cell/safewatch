@@ -1,0 +1,325 @@
+/* ========================================
+   SAFEWATCH PUBLIC WEBSITE ADDITIONS
+======================================== */
+
+html {
+    scroll-padding-top: 100px;
+}
+
+/* PUBLIC NAVIGATION */
+
+nav {
+    position: sticky;
+    top: 0;
+}
+
+.ticker-bar {
+    margin-top: 0;
+}
+
+.ticker-inner {
+    width: max-content;
+}
+
+.hero {
+    min-height: calc(100vh - 105px);
+    padding: 80px 48px;
+}
+
+/* ========================================
+   SUBSCRIPTION PRICING
+======================================== */
+
+.pricing-section {
+    padding: 100px 48px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.pricing-header {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.pricing-header p {
+    margin-top: 18px;
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.pricing-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--cyan);
+    border-radius: 12px;
+
+    padding: 32px 26px;
+
+    box-shadow: var(--shadow);
+
+    display: flex;
+    flex-direction: column;
+
+    transition:
+        transform 0.3s,
+        box-shadow 0.3s;
+}
+
+.pricing-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 14px 30px rgba(31, 65, 114, 0.12);
+}
+
+.yearly-plan {
+    border-top-color: var(--amber);
+}
+
+.plan-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.72rem;
+    letter-spacing: 1.5px;
+    color: var(--cyan);
+    margin-bottom: 18px;
+}
+
+.yearly-plan .plan-label {
+    color: var(--amber);
+}
+
+.pricing-card h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--navy);
+}
+
+.plan-price {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(2.5rem, 4vw, 3.6rem);
+    line-height: 1.1;
+    letter-spacing: 1px;
+    color: var(--cyan);
+    margin-top: 20px;
+}
+
+.plan-price small {
+    font-size: 1.2rem;
+}
+
+.yearly-plan .plan-price {
+    color: var(--amber);
+}
+
+.plan-duration {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-top: 8px;
+    margin-bottom: 24px;
+}
+
+.plan-features {
+    list-style: none;
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+    margin-bottom: 24px;
+    flex: 1;
+}
+
+.plan-features li {
+    position: relative;
+    padding-left: 23px;
+    margin-bottom: 14px;
+    color: var(--text);
+    font-size: 0.87rem;
+    line-height: 1.6;
+}
+
+.plan-features li::before {
+    content: '\2713';
+    position: absolute;
+    left: 0;
+    color: #16a36a;
+    font-weight: 700;
+}
+
+.plan-saving {
+    padding: 12px;
+    margin-bottom: 16px;
+
+    background: var(--amber-dim);
+    border: 1px solid #f5d69c;
+    border-radius: 6px;
+
+    color: #92400e;
+    font-size: 0.82rem;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.plan-status {
+    padding: 12px 10px;
+
+    border: 1px solid var(--border);
+    border-radius: 6px;
+
+    background: var(--bg);
+    color: var(--muted);
+
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* PAYMENT NOTICE */
+
+.payment-notice {
+    margin-top: 30px;
+    padding: 24px;
+
+    border: 1px solid #f5d69c;
+    border-radius: 10px;
+
+    background: var(--amber-dim);
+    color: #92400e;
+
+    text-align: center;
+}
+
+.payment-notice strong {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.payment-notice p {
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+/* ========================================
+   ABOUT SECTION
+======================================== */
+
+.about-section {
+    padding: 90px 48px;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.about-section > p {
+    max-width: 780px;
+    margin: 24px auto 0;
+    color: var(--muted);
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.safety-notice {
+    margin-top: 35px;
+    padding: 25px;
+
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--amber);
+    border-radius: 8px;
+
+    text-align: left;
+    box-shadow: var(--shadow);
+}
+
+.safety-notice strong {
+    display: block;
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+
+.safety-notice p {
+    color: var(--muted);
+    font-size: 0.88rem;
+    line-height: 1.8;
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+a:focus-visible {
+    outline: 3px solid var(--cyan);
+    outline-offset: 4px;
+}
+
+/* ========================================
+   RESPONSIVE PUBLIC WEBSITE
+======================================== */
+
+@media (max-width: 900px) {
+
+    .pricing-section,
+    .about-section {
+        padding: 75px 24px;
+    }
+
+    .pricing-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hero-stats {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .nav-links {
+        gap: 14px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    html {
+        scroll-padding-top: 140px;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 70px 20px;
+    }
+
+    .pricing-section,
+    .about-section {
+        padding: 65px 20px;
+    }
+
+    .pricing-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pricing-card {
+        padding: 28px 24px;
+    }
+
+    .pricing-header {
+        margin-bottom: 35px;
+    }
+
+    .hero-stats {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
+    }
+
+    .payment-notice,
+    .safety-notice {
+        padding: 18px;
+    }
+
+    .nav-logo {
+        font-size: 1.4rem;
+    }
+
+}
